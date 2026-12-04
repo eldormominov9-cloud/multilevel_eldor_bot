@@ -910,5 +910,13 @@
     "qa_score": 9,
     "had_image": true,
     "published_at": "2026-11-29T03:23:47+05:00"
+  },
+  {
+    "category": "vocabulary",
+    "topic": "Kulfat ortidagi yaxshilik: 'A blessing in disguise'",
+    "target_expression": "A blessing in disguise",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-04T23:00:11+05:00"
   }
 ]
