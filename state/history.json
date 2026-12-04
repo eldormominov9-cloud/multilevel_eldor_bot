@@ -918,5 +918,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-04T23:00:11+05:00"
+  },
+  {
+    "category": "exam",
+    "topic": "IELTS Task 1: 'Between... and...' va 'From... to...'",
+    "target_expression": "Between... and... / From... to...",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-05T03:44:03+05:00"
   }
 ]
