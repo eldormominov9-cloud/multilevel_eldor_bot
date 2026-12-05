@@ -934,5 +934,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-05T17:46:51+05:00"
+  },
+  {
+    "category": "method",
+    "topic": "Feynman texnikasi: Qoidalarni sodda tushunish",
+    "target_expression": "The Feynman Technique",
+    "qa_score": 9,
+    "had_image": true,
+    "published_at": "2026-12-05T22:53:08+05:00"
   }
 ]
