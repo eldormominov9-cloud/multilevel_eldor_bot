@@ -966,5 +966,13 @@
     "qa_score": 9,
     "had_image": true,
     "published_at": "2026-12-06T22:53:33+05:00"
+  },
+  {
+    "category": "grammar",
+    "topic": "Wait fe'lidan keyin 'FOR' predlogini unutmaslik",
+    "target_expression": "wait for someone/something",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-07T03:39:50+05:00"
   }
 ]
