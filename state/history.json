@@ -998,5 +998,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-09T22:43:08+05:00"
+  },
+  {
+    "category": "method",
+    "topic": "Habit Stacking: Til o'rganishni kunlik odatga aylantirish",
+    "target_expression": "Habit Stacking (Odatlarni zanjirlash texnikasi)",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-10T05:08:00+05:00"
   }
 ]
