@@ -1006,5 +1006,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-10T05:08:00+05:00"
+  },
+  {
+    "category": "grammar",
+    "topic": "'Mustn't' va 'Don't have to' orasidagi farq",
+    "target_expression": "Mustn't vs Don't have to",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-10T10:43:13+05:00"
   }
 ]
