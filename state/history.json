@@ -1022,5 +1022,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-11T00:10:16+05:00"
+  },
+  {
+    "category": "vocabulary",
+    "topic": "Gapni aylantirmaslik: 'Beat around the bush' idiomasi",
+    "target_expression": "Beat around the bush",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-11T07:17:57+05:00"
   }
 ]
