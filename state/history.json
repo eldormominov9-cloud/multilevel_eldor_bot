@@ -1054,5 +1054,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-12T07:15:02+05:00"
+  },
+  {
+    "category": "vocabulary",
+    "topic": "Tanish tuyulmoq: 'Ring a bell' idiomasi",
+    "target_expression": "Ring a bell",
+    "qa_score": 8,
+    "had_image": true,
+    "published_at": "2026-12-12T12:40:32+05:00"
   }
 ]
