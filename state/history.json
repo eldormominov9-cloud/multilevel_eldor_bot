@@ -1062,5 +1062,13 @@
     "qa_score": 8,
     "had_image": true,
     "published_at": "2026-12-12T12:40:32+05:00"
+  },
+  {
+    "category": "method",
+    "topic": "Shadowing metodi: Talaffuz va ravonlikni oshirish",
+    "target_expression": "Shadowing Technique",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-13T00:05:54+05:00"
   }
 ]
