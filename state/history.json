@@ -1086,5 +1086,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-13T11:12:38+05:00"
+  },
+  {
+    "category": "vocabulary",
+    "topic": "O'zini qo'lga olmoq: 'Pull yourself together' iborasi",
+    "target_expression": "Pull yourself together",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-13T23:35:47+05:00"
   }
 ]
