@@ -1078,5 +1078,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-13T05:50:54+05:00"
+  },
+  {
+    "category": "exam",
+    "topic": "IELTS: 'According to me' xatosi va to'g'ri muqobillari",
+    "target_expression": "'According to me' o'rniga 'In my opinion'",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-13T11:12:38+05:00"
   }
 ]
