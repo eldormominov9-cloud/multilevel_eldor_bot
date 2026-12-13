@@ -1070,5 +1070,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-13T00:05:54+05:00"
+  },
+  {
+    "category": "grammar",
+    "topic": "'If'li shart gaplarda 'will' ishlatmaslik qoidasi",
+    "target_expression": "First Conditional: If + Present Simple (not 'will')",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-13T05:50:54+05:00"
   }
 ]
