@@ -1102,5 +1102,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-14T05:27:36+05:00"
+  },
+  {
+    "category": "vocabulary",
+    "topic": "To'satdan ro'y berish: 'Out of the blue' idiomasi",
+    "target_expression": "Out of the blue",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-14T10:42:22+05:00"
   }
 ]
