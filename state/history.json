@@ -1110,5 +1110,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-14T10:42:22+05:00"
+  },
+  {
+    "category": "exam",
+    "topic": "IELTS Reading: 'False' va 'Not Given' farqi",
+    "target_expression": "False vs. Not Given (IELTS Reading)",
+    "qa_score": 9,
+    "had_image": true,
+    "published_at": "2026-12-15T01:12:47+05:00"
   }
 ]
