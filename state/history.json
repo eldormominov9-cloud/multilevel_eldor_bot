@@ -1126,5 +1126,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-15T10:57:41+05:00"
+  },
+  {
+    "category": "method",
+    "topic": "Active Recall: So'zlarni xotiradan faol chiqarib yodlash",
+    "target_expression": "Active Recall (Retrieval Practice)",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-15T17:15:27+05:00"
   }
 ]
