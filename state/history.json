@@ -1158,5 +1158,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-16T12:38:08+05:00"
+  },
+  {
+    "category": "grammar",
+    "topic": "'Make' va 'Do' fe'llari orasidagi farq",
+    "target_expression": "Make vs. Do",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-16T20:13:27+05:00"
   }
 ]
