@@ -1166,5 +1166,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-16T20:13:27+05:00"
+  },
+  {
+    "category": "vocabulary",
+    "topic": "Intizorlik bilan kutmoq: 'Look forward to' birikmasi",
+    "target_expression": "Look forward to (+ noun / -ing)",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-17T00:39:15+05:00"
   }
 ]
