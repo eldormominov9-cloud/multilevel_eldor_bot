@@ -1174,5 +1174,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-17T00:39:15+05:00"
+  },
+  {
+    "category": "exam",
+    "topic": "IELTS Writing: 'Reason for' va 'Cause of' farqi",
+    "target_expression": "Reason for vs Cause of",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-17T03:47:10+05:00"
   }
 ]
