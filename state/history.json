@@ -1190,5 +1190,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-17T15:43:49+05:00"
+  },
+  {
+    "category": "method",
+    "topic": "Pomodoro texnikasi: Diqqatni jamlab til o'rganish",
+    "target_expression": "The Pomodoro Technique",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-17T20:54:46+05:00"
   }
 ]
