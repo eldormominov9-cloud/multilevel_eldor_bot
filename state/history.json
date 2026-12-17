@@ -1198,5 +1198,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-17T20:54:46+05:00"
+  },
+  {
+    "category": "grammar",
+    "topic": "'For' va 'Since' predloglari orasidagi farq",
+    "target_expression": "For vs Since",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-18T00:45:47+05:00"
   }
 ]
