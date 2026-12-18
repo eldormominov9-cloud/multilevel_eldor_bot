@@ -1206,5 +1206,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-18T00:45:47+05:00"
+  },
+  {
+    "category": "exam",
+    "topic": "IELTS Writing: 'Despite' va 'In spite of' qoidalari",
+    "target_expression": "Despite / In spite of",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-18T15:22:28+05:00"
   }
 ]
