@@ -1222,5 +1222,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-19T00:47:33+05:00"
+  },
+  {
+    "category": "grammar",
+    "topic": "'Stop doing' va 'Stop to do' orasidagi ma'no farqi",
+    "target_expression": "Stop doing vs Stop to do",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-19T15:00:36+05:00"
   }
 ]
