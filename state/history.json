@@ -1254,5 +1254,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-20T15:09:08+05:00"
+  },
+  {
+    "category": "method",
+    "topic": "Chunking metodi: So'zlarni birikma holida yodlash",
+    "target_expression": "Chunking Method (Lexical chunks)",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-20T20:19:24+05:00"
   }
 ]
