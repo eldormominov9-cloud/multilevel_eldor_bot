@@ -1270,5 +1270,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-21T00:11:38+05:00"
+  },
+  {
+    "category": "exam",
+    "topic": "IELTS Writing: 'Outweigh' fe'lini to'g'ri qo'llash",
+    "target_expression": "Outweigh",
+    "qa_score": 7,
+    "had_image": true,
+    "published_at": "2026-12-21T16:29:08+05:00"
   }
 ]
