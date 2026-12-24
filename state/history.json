@@ -1310,5 +1310,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-24T16:17:11+05:00"
+  },
+  {
+    "category": "vocabulary",
+    "topic": "Ikkilanish: 'On the fence' iborasini to'g'ri qo'llash",
+    "target_expression": "on the fence (sit on the fence)",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-25T01:37:24+05:00"
   }
 ]
