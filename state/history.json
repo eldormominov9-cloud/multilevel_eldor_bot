@@ -1334,5 +1334,13 @@
     "qa_score": 7,
     "had_image": true,
     "published_at": "2026-12-25T21:38:09+05:00"
+  },
+  {
+    "category": "exam",
+    "topic": "IELTS Writing: 'Percent' va 'Percentage' so'zlari farqi",
+    "target_expression": "Percent vs Percentage",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-26T01:36:50+05:00"
   }
 ]
