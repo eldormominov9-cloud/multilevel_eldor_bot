@@ -1326,5 +1326,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-25T16:21:17+05:00"
+  },
+  {
+    "category": "grammar",
+    "topic": "Arrive fe'lidan keyin 'IN' va 'AT' predloglari farqi",
+    "target_expression": "Arrive in / Arrive at (not 'arrive to')",
+    "qa_score": 7,
+    "had_image": true,
+    "published_at": "2026-12-25T21:38:09+05:00"
   }
 ]
