@@ -1318,5 +1318,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-25T01:37:24+05:00"
+  },
+  {
+    "category": "method",
+    "topic": "Tarjima qilmaslik: Inglizcha fikrlashni o'rganish",
+    "target_expression": "Thinking in English (Direct thinking method)",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-25T16:21:17+05:00"
   }
 ]
