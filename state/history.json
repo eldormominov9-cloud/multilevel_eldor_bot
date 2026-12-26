@@ -1350,5 +1350,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-26T15:56:49+05:00"
+  },
+  {
+    "category": "grammar",
+    "topic": "'So' va 'Such' so'zlari orasidagi farq",
+    "target_expression": "'So' vs 'Such'",
+    "qa_score": 7,
+    "had_image": true,
+    "published_at": "2026-12-26T20:44:09+05:00"
   }
 ]
