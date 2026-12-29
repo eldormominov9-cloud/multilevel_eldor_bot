@@ -1406,5 +1406,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-29T05:27:16+05:00"
+  },
+  {
+    "category": "vocabulary",
+    "topic": "Har ishda bir xayr bor: 'A blessing in disguise'",
+    "target_expression": "A blessing in disguise",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-29T22:18:11+05:00"
   }
 ]
