@@ -1422,5 +1422,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-30T02:55:29+05:00"
+  },
+  {
+    "category": "vocabulary",
+    "topic": "O'ta qimmat: 'Cost an arm and a leg' idiomasi",
+    "target_expression": "Cost an arm and a leg",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-30T16:37:34+05:00"
   }
 ]
