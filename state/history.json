@@ -1430,5 +1430,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2026-12-30T16:37:34+05:00"
+  },
+  {
+    "category": "exam",
+    "topic": "IELTS Writing: 'Lead to' birikmasini to'g'ri qo'llash",
+    "target_expression": "Lead to (+ noun / V-ing)",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-30T22:05:22+05:00"
   }
 ]
