@@ -1446,5 +1446,13 @@
     "qa_score": 9,
     "had_image": true,
     "published_at": "2026-12-31T02:27:50+05:00"
+  },
+  {
+    "category": "method",
+    "topic": "Extensive Reading: Lug'atsiz o'qish metodi",
+    "target_expression": "Extensive Reading",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2026-12-31T22:08:14+05:00"
   }
 ]
