@@ -1462,5 +1462,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2027-01-01T02:34:03+05:00"
+  },
+  {
+    "category": "exam",
+    "topic": "IELTS Writing: 'Although' bilan 'but'ni birga ishlatmaslik",
+    "target_expression": "Although (without 'but')",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2027-01-01T17:05:41+05:00"
   }
 ]
