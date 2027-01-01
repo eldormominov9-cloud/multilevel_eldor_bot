@@ -1470,5 +1470,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2027-01-01T17:05:41+05:00"
+  },
+  {
+    "category": "vocabulary",
+    "topic": "Noiloj chidamoq: 'Bite the bullet' idiomasi",
+    "target_expression": "Bite the bullet",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2027-01-01T22:21:21+05:00"
   }
 ]
