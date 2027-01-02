@@ -1486,5 +1486,13 @@
     "qa_score": 10,
     "had_image": true,
     "published_at": "2027-01-02T02:55:01+05:00"
+  },
+  {
+    "category": "vocabulary",
+    "topic": "Tushunarli bo'lmoq: 'Make sense' iborasi",
+    "target_expression": "Make sense",
+    "qa_score": 10,
+    "had_image": true,
+    "published_at": "2027-01-02T16:08:48+05:00"
   }
 ]
